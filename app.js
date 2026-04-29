@@ -2,6 +2,17 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const express = require("express");
 const path = require("path");
+
+
+
+
+
+
+
+
+
+
+
 const wrap = require("express-async-error-wrapper");
 const Sql = require("./infra/sql");
 const app = express();
